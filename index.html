@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reuß jüngere Linie 1870 – Ein Atlas nach Georg Brückner</title>
+<meta name="description" content="Interaktiver Atlas des Fürstentums Reuß jüngere Linie im Jahr 1870 nach Georg Brückners Volks- und Landeskunde: Gestein, Gewässer, Wald, Pflanzen, Tiere, Landnutzung und Leben der Bewohner.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F8F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1C2530" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/old-standard.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body>
+<a class="skip" href="#body" id="skip">Zum Text</a>
+<div id="map"></div>
+<div id="panel">
+  <button id="grip" type="button" aria-expanded="false"><span></span></button>
+  <header id="mast">
+    <button id="home" type="button">Reuß j. L. 1870</button>
+    <button id="lang" type="button"></button>
+    <button id="find" type="button" aria-expanded="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M12.6 12.6 17 17"/></svg></button>
+  </header>
+  <div id="search" hidden>
+    <input id="q" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="hits">
+    <ul id="hits" role="listbox"></ul>
+  </div>
+  <main id="body" tabindex="-1"></main>
+  <nav id="turn"></nav>
+</div>
+<div id="tools">
+  <button type="button" id="zin"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg></button>
+  <button type="button" id="zout"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12"/></svg></button>
+  <button type="button" id="whole"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.500 7.500V3.500h4M16.500 7.500V3.500h-4M3.500 12.500v4h4M16.500 12.500v4h-4"/></svg></button>
+  <button type="button" id="tilt" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 15.500 7.500 6l3.500 6 2-3 5 6.500z"/></svg></button>
+</div>
+<div id="scale" aria-hidden="true"><i></i><span></span></div>
+<a id="credit" href="#p=about"></a>
+<div id="tip" role="status"></div>
+<noscript><p class="nojs">Der Atlas braucht JavaScript.</p></noscript>
+<script src="vendor/maplibre-gl.js"></script>
+<script type="module" src="js/atlas.js"></script>
+</body>
+</html>
