@@ -1,0 +1,51 @@
+# key	name	lat	lon	precision (1 located on the sheet, 2 near the named village, 3 approximate)
+kerbe	Kerbe	50.8816	12.0520	1
+hainberg	Hainberg	50.8755	12.0565	1
+weinberg	Weinberg bei Untermhaus	50.8864	12.0555	1
+martinsgrund	Martinsgrund	50.8645	12.0570	1
+hinter-martinsgrund	hinter dem Martinsgrund	50.8648	12.0470	3
+moosschlucht	Mooßschlucht	50.8728	12.0480	3
+kuechengarten	Küchengarten bei Untermhaus	50.8826	12.0680	1
+osterstein	Osterstein	50.8805	12.0632	1
+pfortner-berg	Pfortener Berg	50.8625	12.0950	2
+lasur	Lasur	50.8528	12.0995	1
+zoitsberg	Zoitsberg	50.8335	12.0905	2
+cosse	Die Cosse	50.9160	12.0275	1
+louisenruhe	Louisenruhe am Hainberg	50.8772	12.0610	3
+eulengraben	Eulengraben bei Pöppeln	50.8695	12.0585	3
+diebseiche	Diebseiche auf der ernseer Höhe	50.8833	12.0403	1
+ernseer-forst	Ernseer Forst	50.8890	12.0330	1
+hainteiche	Hainteiche bei Schleiz	50.5716	11.8195	1
+heinrichsruh	Heinrichsruh	50.5536	11.8145	1
+kirschbuehl	Kirschbühl bei Heinrichsruh	50.5562	11.8070	1
+elster-gera	an der Elster bei Gera	50.8850	12.0672	3
+alter-markt	alter Markt in Gera	50.8797	12.0835	2
+koestritz-park	Park zu Köstritz	50.9283	12.0152	1
+koestritz-caaschwitz	zwischen Köstritz und Caaschwitz	50.9395	12.0010	2
+saara-hundhaupten	zwischen Saara und Hundhaupten	50.8390	11.9760	2
+hinter-poeppeln	hinter Pöppeln	50.8712	12.0600	2
+heinrichstein	Heinrichstein	50.4660	11.6800	1
+saalthal	Saalthal bei Saaldorf	50.4588	11.6975	2
+sormitzgrund	Sormitzgrund	50.4860	11.5440	1
+heinrichshuette	Heinrichshütte	50.4715	11.5470	1
+lobenstein-ebersdorf	zwischen Lobenstein und Ebersdorf	50.4680	11.6520	2
+taennich	Tännich bei Lobenstein	50.4400	11.6500	3
+hainberg-weitisberga	Hainberg bei Weitisberga	50.5000	11.5080	3
+stelzenbaum	Stelzenbaum	50.4876	11.9506	1
+reichenfels	Schloß Reichenfels	50.7075	12.0400	1
+sieglitzberg	Sieglitzberg	50.4262	11.6105	1
+jaegersruh	Jägersruh	50.4020	11.5500	1
+hart	Hart bei Langenwetzendorf	50.6780	12.1155	1
+starkenwand	Starkenwand bei Kleinwolschendorf	50.6560	11.9480	3
+weidmannsheil	Weidmannsheil	50.4540	11.7040	1
+poellwitzer-wald	Pöllwitzer Wald	50.6390	12.0600	1
+nachtigallengrund	Nachtigallengrund bei Steinbrücken	50.9455	12.0330	3
+zipfelteich	Zipfelteich bei Görkwitz	50.5976	11.7865	1
+graefenwarther-forst	Gräfenwarther Forst	50.5290	11.7300	2
+erlbachthal	Erlbachthal bei Niederndorf	50.8935	12.0040	2
+frankenwald	Frankenwald	50.4150	11.5400	1
+burgk	Saalthal bei Burgk	50.5550	11.7200	1
+harra-leite	harraische Leite	50.4340	11.6750	3
+saalburg-saale	Saalthal bei Saalburg	50.5010	11.7250	2
+obere-wiesenthal	obere Wiesenthal	50.5480	11.9020	2
+zeulenroda	Umgegend von Zeulenroda	50.6490	11.9790	2

@@ -1,0 +1,44 @@
+# id	name	lat	lon	precision (1 read on a sheet, 2 near a feature on a sheet, 3 from Brückner's bearing and distance)
+koestritzer-bahnhof	Köstritzer Bahnhof	50.9325	12.0274	1
+heinrichshall	Heinrichshall	50.9286	12.0362	1
+chemische-fabrik	Chemische Fabrik	50.9300	12.0394	1
+duerrenberg	Dürrenberg	50.9181	12.0110	1
+cuba	Cuba	50.8859	12.0677	1
+culm	Culm	50.9227	12.1554	1
+roschitz	Roschitz	50.9092	12.0820	1
+wuestfalke	Wüstfalke	50.8181	12.1268	1
+vollersdorf	Vollersdorf	50.8663	12.0437	2
+texdorf	Texdorf	50.8965	12.0395	3
+lichtenau	Lichtenau	50.9570	12.0400	3
+schloss-reichenfels	Schloss Reichenfels	50.7075	12.0400	1
+zoche	Zoche	50.8850	12.1250	3
+kaemmera	Kämmera	50.4745	11.8455	3
+weidendorf	Weidendorf	50.4700	11.8550	3
+platte	Platte	50.4340	11.6750	3
+cosse	Cosse	50.9160	12.0275	1
+poeppeln	Pöppeln	50.8695	12.0675	1
+eleonorenthal	Eleonorenthal	50.9213	11.9825	1
+osterstein	Osterstein	50.8807	12.0631	1
+schlegel	Schlegel	50.4050	11.6200	1
+poellwitz	Pöllwitz	50.6223	12.0470	1
+etzdorf	Etzdorf	50.9335	12.0000	3
+hohendorf	Hohendorf	50.5035	11.7090	3
+pottendorf	Pottendorf	50.8922	12.0389	3
+schliffstein	Schliffstein	50.9039	11.9424	3
+oelsdorf	Oelsdorf	50.9155	12.0210	3
+rosenhof	Rosenhof	50.9579	12.0495	3
+roedel	Rödel	50.9581	12.1064	3
+goldener-kranich	Goldener Kranich	50.9375	12.0906	3
+betzdorf	Betzdorf	50.9291	12.1594	3
+igelsdorf	Igelsdorf	50.6435	11.9121	3
+hermannsdorf-schleiz	Hermannsdorf	50.5108	11.8080	3
+mangelsdorf	Mangelsdorf	50.4949	11.8035	3
+alte-klause	Alte Klause	50.5431	11.8730	3
+desse	Desse	50.8626	11.9248	3
+speutewitz	Speutewitz	50.9103	12.1204	3
+triemsdorf	Triemsdorf	50.6200	11.8297	3
+traundorf	Traundorf	50.4982	11.8860	3
+dittersdorf-tanna	Dittersdorf	50.4823	11.8682	3
+wolstieg	Wolstieg	50.9388	12.1371	3
+wuestenhain	Wüstenhain	50.9226	12.1362	3
+werteln	Werteln	50.8996	12.1595	3

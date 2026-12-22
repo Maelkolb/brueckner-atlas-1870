@@ -1,0 +1,59 @@
+Reuß jüngere Linie 1870: an atlas from Georg Brückner's Volks- und Landeskunde
+
+1. Source code: MIT Licence
+   Applies to site/index.html, site/atlas.css, site/js/ and pipeline/.
+
+Copyright (c) 2026 Maelkolb
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Texts and compiled data: CC BY 4.0
+   https://creativecommons.org/licenses/by/4.0/
+   Applies to sources/, site/data/, site/tiles/, site/thumbs/, docs/ and
+   README.md, except for the files named in 3 and 4.
+
+3. OpenStreetMap data: Open Database Licence 1.0
+   https://opendatacommons.org/licenses/odbl/1-0/
+   site/data/waters.json, ponds.json, roads.json and rails.json contain
+   information from OpenStreetMap, (c) OpenStreetMap contributors.
+
+4. Geognostic map: CC BY-SA 4.0
+   https://creativecommons.org/licenses/by-sa/4.0/
+   site/data/geology.json was traced from the scan by SLUB Dresden /
+   Deutsche Fotothek and is under the same licence.
+
+Sources
+
+- Georg Brückner, Volks- und Landeskunde des Fürstenthums Reuß j. L.,
+  Gera 1870 (public domain), in the edition
+  https://maelkolb.github.io/Thuringia-digital-edition/ (CC BY 4.0)
+- 21 survey sheets 1:25,000, editions of 1873 to 1933, SLUB Dresden,
+  Virtuelles Kartenforum, https://kartenforum.slub-dresden.de/
+  No part of the sheets is reproduced here.
+- Geognostische Specialcharte des Königreichs Sachsen und der angrenzenden
+  Länderabtheilungen, sections XVIII, XIX and XX, 1846, SLUB Dresden /
+  Deutsche Fotothek, CC BY-SA 4.0
+- Gemarkungen: (c) GDI-Th, CC BY 4.0
+- Terrain: Mapterhorn, https://mapterhorn.com/attribution, with data from
+  (c) GDI-Th (dl-de/by-2-0), GeoSN (dl-de/by-2-0) and Bayerische
+  Vermessungsverwaltung (CC BY 4.0)
+- (c) ESA WorldCover project 2021 / contains modified Copernicus Sentinel
+  data (2021) processed by the ESA WorldCover consortium, CC BY 4.0
+- MapLibre GL JS, BSD 3-Clause, see site/vendor/maplibre-LICENSE.txt
+- Old Standard and Work Sans, SIL Open Font Licence 1.1, see site/fonts/

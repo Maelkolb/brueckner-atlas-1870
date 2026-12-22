@@ -1,0 +1,50 @@
+# name	kind	lat	lon	precision	from	to	state	de	en	page	block
+Saalbach (Saalhammer)	hammer	50.4075	11.7607	1	1648	1810	gone	Nach 1648 wieder in Gang; 1810 in eine Lohgerberei verwandelt.	Working again after 1648; turned into a tannery in 1810.	245	b4
+Kupferschmelzhütte im Lemnitzhammer	copper	50.4303	11.6755	1	1666	1741	gone	1666 wieder in Gang, 1741 kalt gelegt.	In blast again from 1666, shut down in 1741.	245	b5
+Lemnitzhammer	hammer	50.4308	11.6745	1	1648	1856	gone	Eisenhammer bis 1856, dann Wollgarnspinnerei und Tuchfabrik.	Iron hammer until 1856, then a woollen mill and cloth factory.	245	b8
+Kupferplatte bei Harra	copper	50.4185	11.6880	3	1666	1769	gone	Kupferschmelzhütte, 1666 wieder in Gang, 1769 kalt gelegt.	Copper smelter, in blast again from 1666, shut down in 1769.	245	b5
+Haueisen	alum	50.4617	11.6965	2	1683	1716	gone	Alaun- und Vitriolwerk, 1683 wieder erbaut, zwischen 1700 und 1716 eingegangen.	Alum and vitriol works, rebuilt in 1683, given up between 1700 and 1716.	245	b6
+Alaunwerk Oberböhmsdorf	alum	50.5665	11.8390	3	1660	1665	gone	Alaun- und Vitriolwerk, 1660 bis 1665.	Alum and vitriol works, 1660 to 1665.	245	b6
+Alaunwerk Oschitz	alum	50.5650	11.7880	3	1695	1716	gone	1695 neu erbaut, wegen des gesunkenen Alaunpreises eingegangen.	Built in 1695, given up when the price of alum fell.	245	b6
+Alaunwerk Pottiga	alum	50.4095	11.7390	3	1747	1797	gone	Alaun- und Vitriolwerk, 1747 bis 1797; im Stollen wird seit 1859 gelber Ocker gewonnen. [[247#b2]]	Alum and vitriol works, 1747 to 1797; yellow ochre has been dug in its adit since 1859. [[247#b2]]	245	b2
+Christiansglück	alum	50.4687	11.7133	1	1799	1831	gone	Alaun- und Vitriolwerk, 1799 bis 1831.	Alum and vitriol works, 1799 to 1831.	245	b2
+Spaniershammer	hammer	50.4465	11.6945	1	1648	1852	gone	1852 kalt, 1861 Schneidemühle und Ziegelei.	Idle by 1852, a sawmill and brickworks from 1861.	245	b7
+Hammerwerk zu Blankenstein	hammer	50.4015	11.7010	1	1801	1827	gone	1801 wieder aufgebaut, 1827 außer Betrieb, 1830 Tuchfabrik.	Rebuilt in 1801, idle from 1827, a cloth factory in 1830.	245	b9
+Solmsgrün	hammer	50.4640	11.5385	3	1720		cold	1720 von Erdmuthe Benigna, geb. Gräfin von Solms, gekauft; steht seit mehreren Jahren kalt.	Bought in 1720 by Erdmuthe Benigna, born Countess of Solms; idle for several years.	245	b10
+Klettigshammer	hammer	50.4836	11.5473	1	1648	1827	gone	Als Hüttenwerk 1827 eingegangen; Mahl- und Schneidemühle bestehen fort.	Closed as an ironworks in 1827; its corn mill and sawmill carry on.	245	b11
+Schmelzhütte an der Sormitz	silver	50.5030	11.5440	3	1699	1732	gone	Schmolz die Silbererze des Silberbergs bei Gahma, 1699 bis 1732; später Drahtmühle.	Smelted the silver ore of the Silberberg near Gahma, 1699 to 1732; later a wire mill.	245	b12
+Hämmerleinsmühle	hammer	50.4455	11.6695	2	1729	1745	gone	Schmelzofen an der Kleinfriesa von 1729, seit 1745 Mühle.	Furnace on the Kleinfriesa of 1729, a mill since 1745.	246	b2
+Gottliebsthal	hammer	50.4483	11.6925	1	1782	1849	gone	1782 Blauofen mit Frischfeuer, 1849 Wollgarnspinnerei und Tuchfabrik.	Blast furnace and finery of 1782, woollen mill and cloth factory from 1849.	246	b3
+Polnischer Hammer	hammer	50.4640	11.6920	2	1795	1846	gone	1795 erbaut, seit 1846 kalt und verfallen.	Built in 1795, idle since 1846 and in ruins.	246	b4
+Neuwerk	hammer	50.4507	11.6985	2	1803	1823	gone	Waffenhammer von 1803, 1823 eingestellt.	Weapon forge of 1803, given up in 1823.	246	b5
+Klosterhammer	hammer	50.5175	11.7253	1	1693	1843	gone	1693 erneuert, 1784 wieder eingerichtet, 1843 verkauft; nun Wollgarnspinnerei.	Renewed in 1693, refitted in 1784, sold in 1843; now a woollen mill.	246	b6
+Sophienthal	hammer	50.5205	11.7350	3	1763	1840	gone	Zainhammer an der Wettera, 1763 errichtet, 1840 abgebrochen.	Bar-iron hammer on the Wettera, built in 1763, pulled down in 1840.	246	b7
+Oberwetterhammer	hammer	50.5290	11.8174	3	1766	1838	gone	1766 erbaut, 1838 eingegangen; jetzt Hammermühle.	Built in 1766, closed in 1838; now the Hammermühle.	246	b8
+Ernestine Augusta	hammer	50.5897	11.7832	2	1741	1836	gone	1741 abgebrannt, wieder erbaut und bis 1836 in Betrieb; jetzt Hochofenmühle.	Burnt down in 1741, rebuilt and run until 1836; now the Hochofenmühle.	246	b9
+Hütte bei Weckersdorf	silver	50.6170	11.8930	3	1794	1800	gone	Silber- und Kupferhütte an der Stelle der Göllersmühle, 1794 bis um 1800.	Silver and copper smelter on the site of the Göllersmühle, 1794 to about 1800.	246	b10
+Benignengrün	hammer	50.4579	11.5327	1	1659		working	Hammer am Langwasser, 1659 zuerst genannt; nur zeitweise in Betrieb.	Hammer on the Langwasser, first named in 1659; worked only at times.	246	b12
+Heinrichshütte	hammer	50.4715	11.5470	1	1729		working	1729 Drahthammer, 1836 als neues Werk errichtet; seit 1865 spärlich betrieben.	Wire hammer of 1729, a new works from 1836; little used since 1865.	246	b13
+Neuhammer	hammer	50.4590	11.6975	1	1650		working	1650 statt des verwüsteten Haueisen erbaut; seit 1869 im Besitz der fürstlichen Kammer.	Built in 1650 to replace the ravaged Haueisen; owned by the princely chamber since 1869.	246	b14
+Heinrichsthaler Hammer	hammer	50.5226	11.7459	1	1766		working	Wetter- oder Brückenhammer an der Wettera, 1766 erbaut.	Wetter- or Brückenhammer on the Wettera, built in 1766.	246	b15
+Glücksthaler Hammer	hammer	50.5144	11.7717	1	1766		working	Schuberts-Hammer an der Wettera, 1766 errichtet; stand von 1816 bis 1848 still.	Schubert’s hammer on the Wettera, built in 1766; idle from 1816 to 1848.	246	b16
+Antimongrube Oberböhmsdorf	antimony	50.5560	11.8420	2	1819	1866	gone	Antimongrube, 1819 bis 1866 in Gang.	Antimony mine, worked from 1819 to 1866.	245	b2
+Silberberg bei Gahma	silver	50.5075	11.5376	1	1690	1810	gone	Silbergrube, Ende des 17. Jahrhunderts wieder in Gang, 1810 erloschen.	Silver mine, reopened at the end of the 17th century, extinct in 1810.	245	b2
+Gotthilf bei Löhma	silver	50.6060	11.8460	3	1790	1790	gone	Silbergruben, 1790 auf kurze Zeit in Betrieb.	Silver mines, worked for a short while in 1790.	245	b2
+St. Katharina am Schloßberg	silver	50.5790	11.8160	2	1600	1618	gone	Silbergrube bei Schleiz, vor dem Dreißigjährigen Krieg.	Silver mine near Schleiz, before the Thirty Years’ War.	243	b4
+Goldgrube bei Zollgrün	gold	50.5170	11.8250	3	1600	1618	gone	Goldgrube vor dem Dreißigjährigen Krieg; die Volkssage kennt dort noch mehr.	Gold mine before the Thirty Years’ War; legend tells of more there.	243	b4
+Gold- und Zinnseife an der Wettera	gold	50.5245	11.7500	2	1600	1618	gone	Bergbeamte berichten 1617, man habe in der Wettera Gold- und Zinnseifen gehabt.	In 1617 mining officials reported that gold and tin had been washed in the Wettera.	243	b4
+Thramitz	silver	50.5130	11.7850	3	1600	1618	gone	Silber- und Kupfergrube zwischen Raila und Glücksthal.	Silver and copper mine between Raila and Glücksthal.	243	b4
+Kaiser Siegmund im Saalwald	copper	50.4640	11.7250	3	1600	1618	gone	Kupfergrube vor dem Dreißigjährigen Krieg.	Copper mine before the Thirty Years’ War.	243	b4
+Schütz bei Pottiga	copper	50.4185	11.7330	3	1600	1618	gone	Kupfergrube vor dem Dreißigjährigen Krieg.	Copper mine before the Thirty Years’ War.	243	b4
+Bleistollen am Muckenberg	silver	50.4530	11.6850	2	1600	1618	gone	Blei- und Silbergrube vor dem Dreißigjährigen Krieg.	Lead and silver mine before the Thirty Years’ War.	243	b4
+Silberschlössel bei Weitisberga	silver	50.5010	11.5150	3	1600	1618	gone	Silbergrube vor dem Dreißigjährigen Krieg.	Silver mine before the Thirty Years’ War.	243	b4
+Schieferbruch Koselstein	slate	50.4541	11.5675	1	1725		working	Seit Januar 1725; 25 bis 30 Arbeiter, 16.000 Centner im Jahr 1868.	Since January 1725; 25 to 30 men, 16,000 hundredweight in 1868.	247	b1
+Schieferbruch Vogelberg	slate	50.4446	11.5395	1	1859		working	Seit April 1859; 50 Arbeiter, 5.850 Centner im Jahr 1868.	Since April 1859; 50 men, 5,850 hundredweight in 1868.	247	b1
+Schieferbrüche bei Ullersreuth und Göritz	slate	50.4250	11.7980	2	1792		working	Sieben Brüche verliehen, vier mit 40 Mann belegt (Ende 1866).	Seven quarries leased, four of them worked by 40 men (end of 1866).	247	b2
+Schieferbrüche bei Mödlareuth und Gebersreuth	slate	50.4280	11.8780	2	1792		working	Dritte Dachschieferablagerung des Oberlandes.	The third bed of roofing slate in the Oberland.	247	b2
+Saline Heinrichshall	salt	50.9286	12.0362	1	1830		working	1830 von Glenck gegründet. [[507#b3]] Drei Bohrlöcher treffen in 297 Fuß Tiefe Soole, in 317 Fuß Steinsalz.	Founded by Glenck in 1830. [[507#b3]] Three boreholes struck brine at 297 feet and rock salt at 317.	250	b3
+Chemische Fabrik	salt	50.9300	12.0394	1	1864		working	Dicht hinter der Saline; macht aus der Soole über 25.000 Centner Soda im Jahr (1864).	Right behind the saltworks; turns brine into more than 25,000 hundredweight of soda a year (1864).	507	b3
+Braunkohlenwerk Kleinaga	coal	50.9590	12.0965	3	1826		cold	Ein Schacht von 1821 lief voll Wasser. Seit etwa 1826 hob eine Dampfmaschine das Wasser. [[251#b7]] 1855 arbeiteten hier rund 90 Leute; 1870 liegt das Werk „im Augenblicke fast brach“.	A shaft of 1821 flooded. From about 1826 a steam engine kept the water down. [[251#b7]] In 1855 some 90 people worked here; in 1870 it lies “almost idle for the moment”.	252	b1
+Braunkohlenwerk Seeligenstädt	coal	50.9520	12.1150	3	1855		working	1855 mit etwa 15 Arbeitern genannt; gehört jetzt der chemischen Fabrik.	Named in 1855 with about 15 men; now owned by the chemical factory.	252	b1
+Braunkohlenwerk Reichenbach	coal	50.9445	12.0890	3	1851		working	Anfänglich Raubbau, seit 1853 mit etwa 20 Arbeitern kunstmäßig betrieben.	Haphazard digging at first, worked properly with about 20 men since 1853.	252	b1
+Braunkohlenwerk Kretzschwitz	coal	50.9345	12.1330	3			cold	„Liegt gegenwärtig kalt.“	“Lies idle at present.”	252	b1
